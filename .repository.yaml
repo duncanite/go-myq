@@ -1,0 +1,10 @@
+description: "Design research for a Go module for Chamberlain and LiftMaster myQ garage door openers: what the devices offer and the ways into them. Nothing is built yet."
+topics:
+  - chamberlain
+  - garage-door
+  - go
+  - golang
+  - home-automation
+  - liftmaster
+  - myq
+  - smart-home
